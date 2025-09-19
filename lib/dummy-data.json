@@ -1,0 +1,215 @@
+{
+  "refugeeRequests": [
+    {
+      "id": "req-001",
+      "name": "Ahmad Hassan",
+      "age": 34,
+      "symptoms": ["fever", "cough", "fatigue"],
+      "severity": "moderate",
+      "location": { "lat": 33.8938, "lng": 35.5018, "address": "Beirut, Lebanon" },
+      "timestamp": "2024-01-15T10:30:00Z",
+      "status": "pending",
+      "language": "Arabic"
+    },
+    {
+      "id": "req-002",
+      "name": "Fatima Al-Rashid",
+      "age": 28,
+      "symptoms": ["severe headache", "nausea", "dizziness"],
+      "severity": "severe",
+      "location": { "lat": 33.8869, "lng": 35.5131, "address": "Hamra, Beirut" },
+      "timestamp": "2024-01-15T11:45:00Z",
+      "status": "urgent",
+      "language": "Arabic"
+    },
+    {
+      "id": "req-003",
+      "name": "Marie Dubois",
+      "age": 45,
+      "symptoms": ["back pain", "muscle stiffness"],
+      "severity": "mild",
+      "location": { "lat": 33.8704, "lng": 35.5037, "address": "Verdun, Beirut" },
+      "timestamp": "2024-01-15T09:15:00Z",
+      "status": "resolved",
+      "language": "French"
+    }
+  ],
+  "healthServices": [
+    {
+      "id": "service-001",
+      "name": "UNHCR Primary Health Clinic",
+      "type": "clinic",
+      "location": { "lat": 33.8886, "lng": 35.4955, "address": "Ras Beirut" },
+      "services": ["General Medicine", "Pediatrics", "Emergency Care"],
+      "hours": "8:00 AM - 6:00 PM",
+      "contact": "+961-1-123456",
+      "languages": ["Arabic", "English", "French"]
+    },
+    {
+      "id": "service-002",
+      "name": "Red Cross Pharmacy",
+      "type": "pharmacy",
+      "location": { "lat": 33.8792, "lng": 35.5089, "address": "Hamra Street" },
+      "services": ["Prescription Medications", "First Aid Supplies", "Health Consultations"],
+      "hours": "9:00 AM - 9:00 PM",
+      "contact": "+961-1-234567",
+      "languages": ["Arabic", "English"]
+    },
+    {
+      "id": "service-003",
+      "name": "MSF Mobile Clinic",
+      "type": "mobile",
+      "location": { "lat": 33.865, "lng": 35.485, "address": "Shatila Camp" },
+      "services": ["Emergency Medicine", "Maternal Health", "Mental Health"],
+      "hours": "10:00 AM - 4:00 PM",
+      "contact": "+961-1-345678",
+      "languages": ["Arabic", "French", "English"]
+    }
+  ],
+  "chatbotResponses": {
+    "en": {
+      "greeting": "Hello! I'm your AI health assistant. How can I help you today?",
+      "fever_cough": "Based on your symptoms of fever and cough, you may have a mild respiratory infection. Please rest, drink plenty of fluids, and monitor your temperature. If symptoms worsen or persist for more than 3 days, please seek medical attention.",
+      "emergency": "This sounds like it could be serious. Please seek immediate medical attention or call emergency services at 112. Would you like me to help you find the nearest hospital?"
+    },
+    "ar": {
+      "greeting": "مرحباً! أنا مساعدك الصحي الذكي. كيف يمكنني مساعدتك اليوم؟",
+      "fever_cough": "بناءً على أعراض الحمى والسعال، قد تكون لديك عدوى تنفسية خفيفة. يرجى الراحة وشرب الكثير من السوائل ومراقبة درجة حرارتك. إذا ساءت الأعراض أو استمرت لأكثر من 3 أيام، يرجى طلب العناية الطبية.",
+      "emergency": "يبدو أن هذا قد يكون خطيراً. يرجى طلب العناية الطبية الفورية أو الاتصال بخدمات الطوارئ على الرقم 112. هل تريد مني مساعدتك في العثور على أقرب مستشفى؟"
+    },
+    "fr": {
+      "greeting": "Bonjour! Je suis votre assistant santé IA. Comment puis-je vous aider aujourd'hui?",
+      "fever_cough": "D'après vos symptômes de fièvre et de toux, vous pourriez avoir une infection respiratoire légère. Veuillez vous reposer, boire beaucoup de liquides et surveiller votre température. Si les symptômes s'aggravent ou persistent plus de 3 jours, consultez un médecin.",
+      "emergency": "Cela semble potentiellement grave. Veuillez consulter immédiatement un médecin ou appeler les services d'urgence au 112. Voulez-vous que je vous aide à trouver l'hôpital le plus proche?"
+    }
+  },
+  "healthEducation": [
+    {
+      "id": "edu-001",
+      "title": "Preventing Cholera: Essential Guidelines",
+      "category": "Prevention",
+      "languages": ["en", "ar", "fr"],
+      "content": {
+        "en": "Cholera is a waterborne disease that can be prevented by following proper hygiene practices...",
+        "ar": "الكوليرا مرض ينتقل عن طريق المياه ويمكن الوقاية منه باتباع ممارسات النظافة المناسبة...",
+        "fr": "Le choléra est une maladie d'origine hydrique qui peut être prévenue en suivant des pratiques d'hygiène appropriées..."
+      },
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "edu-002",
+      "title": "First Aid Basics for Families",
+      "category": "Emergency Care",
+      "languages": ["en", "ar", "fr"],
+      "content": {
+        "en": "Learn essential first aid techniques that every family should know...",
+        "ar": "تعلم تقنيات الإسعافات الأولية الأساسية التي يجب أن تعرفها كل عائلة...",
+        "fr": "Apprenez les techniques de premiers secours essentielles que chaque famille devrait connaître..."
+      },
+      "image": "/placeholder.svg?height=200&width=300"
+    },
+    {
+      "id": "edu-003",
+      "title": "Nutrition Tips for Refugee Families",
+      "category": "Nutrition",
+      "languages": ["en", "ar", "fr"],
+      "content": {
+        "en": "Maintaining proper nutrition in challenging circumstances...",
+        "ar": "الحفاظ على التغذية السليمة في الظروف الصعبة...",
+        "fr": "Maintenir une nutrition adéquate dans des circonstances difficiles..."
+      },
+      "image": "/placeholder.svg?height=200&width=300"
+    }
+  ],
+  "reports": [
+    {
+      "id": "20",
+      "userName": "Ahmad Hassan",
+      "contactNumber": "+961-70-123456",
+      "email": "ahmad.hassan@email.com",
+      "age": 34,
+      "gender": "Male",
+      "address": "Beirut, Lebanon",
+      "emergencyContact": "+961-70-654321",
+      "history": [
+        {
+          "title": "Initial Assessment",
+          "description": "Patient presented with fever, cough, and fatigue. No previous medical history of chronic conditions.",
+          "woundImages": ["/placeholder.jpg", "/placeholder.jpg"],
+          "scannedImages": ["/placeholder.jpg"],
+          "prescription": "Paracetamol 500mg every 6 hours, Rest and fluids",
+          "temperature": "38.5°C",
+          "bloodPressure": "120/80",
+          "heartRate": "85 bpm",
+          "oxygenSaturation": "98%",
+          "timestamp": "2024-01-15T10:30:00Z",
+          "doctor": "Dr. Sarah Johnson"
+        },
+        {
+          "title": "Follow-up Visit",
+          "description": "Patient showing improvement. Fever reduced, cough persists but less severe.",
+          "woundImages": [],
+          "scannedImages": ["/placeholder.jpg"],
+          "prescription": "Continue Paracetamol, Add cough syrup",
+          "temperature": "37.2°C",
+          "bloodPressure": "118/78",
+          "heartRate": "82 bpm",
+          "oxygenSaturation": "99%",
+          "timestamp": "2024-01-17T14:20:00Z",
+          "doctor": "Dr. Sarah Johnson"
+        }
+      ]
+    },
+    {
+      "id": "90",
+      "userName": "Fatima Al-Rashid",
+      "contactNumber": "+961-70-234567",
+      "email": "fatima.alrashid@email.com",
+      "age": 28,
+      "gender": "Female",
+      "address": "Hamra, Beirut",
+      "emergencyContact": "+961-70-765432",
+      "history": [
+        {
+          "title": "Emergency Assessment",
+          "description": "Patient presented with severe headache, nausea, and dizziness. Immediate attention required.",
+          "woundImages": ["/placeholder.jpg"],
+          "scannedImages": ["/placeholder.jpg", "/placeholder.jpg"],
+          "prescription": "Ibuprofen 400mg, Anti-nausea medication, Bed rest",
+          "temperature": "36.8°C",
+          "bloodPressure": "140/90",
+          "heartRate": "95 bpm",
+          "oxygenSaturation": "96%",
+          "timestamp": "2024-01-15T11:45:00Z",
+          "doctor": "Dr. Michael Chen"
+        },
+        {
+          "title": "CT Scan Results",
+          "description": "CT scan performed to rule out serious conditions. Results show no abnormalities.",
+          "woundImages": [],
+          "scannedImages": ["/placeholder.jpg", "/placeholder.jpg", "/placeholder.jpg"],
+          "prescription": "Continue current medication, Monitor symptoms",
+          "temperature": "36.5°C",
+          "bloodPressure": "135/85",
+          "heartRate": "88 bpm",
+          "oxygenSaturation": "98%",
+          "timestamp": "2024-01-16T09:15:00Z",
+          "doctor": "Dr. Michael Chen"
+        },
+        {
+          "title": "Discharge Summary",
+          "description": "Patient condition stable. Headache resolved, no dizziness. Ready for discharge with follow-up instructions.",
+          "woundImages": [],
+          "scannedImages": [],
+          "prescription": "Continue Ibuprofen as needed, Follow-up in 1 week",
+          "temperature": "36.2°C",
+          "bloodPressure": "125/80",
+          "heartRate": "80 bpm",
+          "oxygenSaturation": "99%",
+          "timestamp": "2024-01-18T16:30:00Z",
+          "doctor": "Dr. Michael Chen"
+        }
+      ]
+    }
+  ]
+}
